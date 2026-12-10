@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mimoka17.twa",
+        "sha256_cert_fingerprints": ["37:8B:43:17:45:65:44:1A:F0:F6:64:FD:11:04:B0:24:92:95:61:8A:34:14:5A:1B:EB:0B:C5:50:56:98:79:10"]
+      }
+    }]
